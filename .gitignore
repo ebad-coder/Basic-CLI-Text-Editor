@@ -1,0 +1,19 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+
+# IDE files (VS Code, Visual Studio, CLion)
+.vscode/
+.vs/
+.idea/
+*.user
